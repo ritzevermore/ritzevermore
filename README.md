@@ -1,4 +1,7 @@
-## Hi there 👋
+hi I'm ritz
+
+I use he/him mostly, I rp alot, and I often sign people's ATA and strawpage in character as _AVI_ (or the fella in my pfp).
+I'm 17 and most infos r in my straw
 
 <!--
 **ritzevermore/ritzevermore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
